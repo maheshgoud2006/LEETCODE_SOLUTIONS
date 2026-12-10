@@ -8,10 +8,7 @@ class Solution(object):
         n=len(nums)
         for i in nums:
             res[i]=res.get(i,0)+1
-
-
-        for key,value in res.items():
-            if value>n/2:
-                return key
+            if res[i]>n//2:
+                return i
                     
         
