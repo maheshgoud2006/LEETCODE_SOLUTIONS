@@ -12,7 +12,9 @@ class Solution(object):
                     c=p
             d=c
             step+=1
+
         return step
+        
 
         
         
